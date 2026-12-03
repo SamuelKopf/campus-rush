@@ -4,7 +4,7 @@ Jogo *idle* (incremental) no estilo AdVenture Capitalist, ambientado em Fortalez
 
 Projeto da disciplina de Computação Gráfica (Unifor). Equipe: João Victor Araújo, Samuel Kopf, Gabriel Rocha e Reynaldo Athayde.
 
-- **Vídeo de gameplay (partida completa):** _link do YouTube_
+- **Vídeo de gameplay (partida completa):** https://www.youtube.com/watch?v=ycq0x2TW0xs
 - **Executável para Windows:** na página de *Releases* deste repositório (`Campus Rush.exe`, não precisa do Godot)
 - **Motor:** Godot 4.7 (GL Compatibility), GDScript
 
