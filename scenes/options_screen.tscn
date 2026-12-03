@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bkd1p0gkejtsx"]
+
+[ext_resource type="Script" uid="uid://d22ltm33hkuwc" path="res://scenes/options_screen.gd" id="1_ffprp"]
+
+[node name="OptionsScreen" type="Control" unique_id=1930768867]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ffprp")

@@ -1,0 +1,223 @@
+{
+ "negocios": [
+  {
+   "id": "botijoes",
+   "custo_base": 4,
+   "desbloqueio": 0,
+   "receita": 1,
+   "ciclo": 1,
+   "gerente": 1000
+  },
+  {
+   "id": "revenda",
+   "custo_base": 60,
+   "desbloqueio": 60,
+   "receita": 60,
+   "ciclo": 3,
+   "gerente": 15000
+  },
+  {
+   "id": "distribuidora",
+   "custo_base": 720,
+   "desbloqueio": 720,
+   "receita": 540,
+   "ciclo": 6,
+   "gerente": 100000
+  },
+  {
+   "id": "frota",
+   "custo_base": 8640,
+   "desbloqueio": 8640,
+   "receita": 4320,
+   "ciclo": 12,
+   "gerente": 500000
+  },
+  {
+   "id": "radio",
+   "custo_base": 103680,
+   "desbloqueio": 103680,
+   "receita": 51840,
+   "ciclo": 24,
+   "gerente": 1200000,
+   "fase": 2,
+   "requer": "frota"
+  },
+  {
+   "id": "agua",
+   "custo_base": 1244160,
+   "desbloqueio": 1244160,
+   "receita": 622080,
+   "ciclo": 48,
+   "gerente": 10000000,
+   "fase": 2,
+   "requer": "radio"
+  },
+  {
+   "id": "esmaltec",
+   "custo_base": 14929920,
+   "desbloqueio": 14929920,
+   "receita": 7464960,
+   "ciclo": 96,
+   "gerente": 111000000,
+   "fase": 2,
+   "requer": "agua"
+  }
+ ],
+ "melhorias": [
+  {
+   "id": "botijoes_reforcados",
+   "alvo": "botijoes",
+   "mult": 3,
+   "custo": 2500,
+   "pai": "",
+   "fase": 1
+  },
+  {
+   "id": "balcao_novo",
+   "alvo": "revenda",
+   "mult": 3,
+   "custo": 40000,
+   "pai": "botijoes_reforcados",
+   "fase": 1
+  },
+  {
+   "id": "entrega_bicicleta",
+   "alvo": "botijoes",
+   "mult": 3,
+   "custo": 150000,
+   "pai": "botijoes_reforcados",
+   "fase": 1
+  },
+  {
+   "id": "caminhoes_novos",
+   "alvo": "distribuidora",
+   "mult": 3,
+   "custo": 400000,
+   "pai": "balcao_novo",
+   "fase": 1
+  },
+  {
+   "id": "envase_automatico",
+   "alvo": "frota",
+   "mult": 3,
+   "custo": 5000000,
+   "pai": "caminhoes_novos",
+   "fase": 1
+  },
+  {
+   "id": "contabilidade",
+   "alvo": "todos",
+   "mult": 2,
+   "custo": 25000000,
+   "pai": "envase_automatico",
+   "fase": 1
+  },
+  {
+   "id": "anuncio_radio",
+   "alvo": "todos",
+   "mult": 2,
+   "custo": 100000000,
+   "pai": "",
+   "fase": 2
+  },
+  {
+   "id": "locutores",
+   "alvo": "radio",
+   "mult": 3,
+   "custo": 50000000,
+   "pai": "anuncio_radio",
+   "fase": 2
+  },
+  {
+   "id": "fonte_nova",
+   "alvo": "agua",
+   "mult": 3,
+   "custo": 500000000,
+   "pai": "locutores",
+   "fase": 2
+  },
+  {
+   "id": "linha_montagem",
+   "alvo": "esmaltec",
+   "mult": 3,
+   "custo": 5000000000,
+   "pai": "fonte_nova",
+   "fase": 2
+  },
+  {
+   "id": "exportacao",
+   "alvo": "todos",
+   "mult": 2,
+   "custo": 20000000000,
+   "pai": "linha_montagem",
+   "fase": 2
+  }
+ ],
+ "campus": {
+  "fund": {
+   "tipo": "unico",
+   "custo": 1000000000.0,
+   "deps": [],
+   "requer_negocio": "esmaltec"
+  },
+  "terr": {
+   "tipo": "unico",
+   "custo": 2500000000.0,
+   "deps": [
+    "fund"
+   ]
+  },
+  "sala": {
+   "tipo": "unico",
+   "custo": 6000000000.0,
+   "deps": [
+    "terr"
+   ]
+  },
+  "lab": {
+   "tipo": "unico",
+   "custo": 12000000000.0,
+   "deps": [
+    "sala"
+   ]
+  },
+  "bib": {
+   "tipo": "unico",
+   "custo": 12000000000.0,
+   "deps": [
+    "sala"
+   ]
+  },
+  "adm": {
+   "tipo": "unico",
+   "custo": 12000000000.0,
+   "deps": [
+    "sala"
+   ]
+  },
+  "prof": {
+   "tipo": "qtd",
+   "custo": 1500000000.0,
+   "meta": 10,
+   "deps": [
+    "lab",
+    "bib",
+    "adm"
+   ]
+  },
+  "aut": {
+   "tipo": "unico",
+   "custo": 35000000000.0,
+   "deps": [
+    "prof"
+   ]
+  },
+  "inau": {
+   "tipo": "unico",
+   "custo": 60000000000.0,
+   "deps": [
+    "aut"
+   ]
+  }
+ }
+}

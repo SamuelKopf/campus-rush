@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b03f0smaa3xph"]
+
+[ext_resource type="Script" uid="uid://ckgi8tbrsqhb6" path="res://scenes/game_screen.gd" id="1_8mhku"]
+
+[node name="GameScreen" type="Control" unique_id=866236093]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_8mhku")

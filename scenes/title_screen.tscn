@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://boo84jidt3fur"]
+
+[ext_resource type="Script" uid="uid://bcsvf287rttsv" path="res://scenes/title_screen.gd" id="1_fgkus"]
+
+[node name="TitleScreen" type="Control" unique_id=363967976]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_fgkus")

@@ -1,0 +1,16 @@
+# Godot 4: cache e importações geradas pelo editor
+.godot/
+
+# Executáveis exportados (vão na página de Releases do GitHub, não no repositório)
+*.exe
+*.pck
+*.avi
+*.mp4
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
